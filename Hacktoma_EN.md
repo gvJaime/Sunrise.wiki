@@ -13,6 +13,7 @@ In order to make it happen, the optics need to be displaced forward a little dis
 * An Optoma ML750 projector
 * A small phillips screw driver.
 	* The tip must be around 2,4mm wide and 20mm long, or you may run into problems because of the screw driver not reaching certain screws
+	* If it's slightly magnetized, it will be better. This screw driver must be able to place screws through very narrow places.
 * A small flat screw driver, to lift flaps with care.
 * Small pliers.
 
@@ -47,10 +48,69 @@ Although the upper case feels it's loose, we are not finished yet. There is a fi
 
 <img src="./Photos/Hacktoma/IMG_5738.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5740.JPG" height="285" align="center">
 
-Lifting and leaning towards the back part, carefully because it is still attached to the rest of the electronics by that bronze ribbon. Take the upper case out of the way like you were opening a box, and open it enough for you to be able to make your way to the ribbon. 
+After releasing the the case with the help of a flat screw, lift and lean the case towards the back part (carefully because it is still attached to the rest of the electronics by that bronze ribbon). Take the upper case out of the way like if you were opening a box, and open it enough for you to be able to make your way to the ribbon. 
 
-It detaches from the button electronics on the upper case by pulling the white part of the connector. The white part makes a subtle *click* when released, please note that you will have to pull both of the sides of the part. 
+The ribbon detaches from the keypad electronics on the upper case by pulling the white part of the connector. The white part makes a subtle *click* when released, please note that you will have to pull both of the sides of the part. 
 
 After that, the ribbon comes out freely.
 
 Set the upper case aside in a place where it can be safe, and we go on to the next step.
+
+####Step 2: Back case removal
+
+<img src="./Photos/Hacktoma/IMG_5750.JPG" height="285" align="center">
+
+Through the gap bewteen the ribbon and the speaker, you can see a tiny little screw sitting down there. Unscrewing it releases the back case.
+
+<img src="./Photos/Hacktoma/IMG_5751.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5759.JPG" height="285" align="center">
+
+With the help of the flat screwdriver, take the back case out. Don't set it aside yet because it's still held by the speaker's cable. Using the pliers, gently pull the plug. Then you can take the back case to a safe place and go on with the disassembly.
+
+####Lower case removal
+
+<img src="./Photos/Hacktoma/IMG_5743.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5744.JPG" height="285" align="center">
+
+First, we need to remove the front lens top. It goes out with a simple twist, but you need to make a little force until it gets loose. 
+
+<img src="./Photos/Hacktoma/IMG_5745.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5746.JPG" height="285" align="center">
+
+After that, simply pull from it. You can keep that away, because reassembly of this part is not possible once the hack has been made.
+
+<img src="./Photos/Hacktoma/IMG_5752.JPG" height="285" align="center">
+
+Now, remove the kapton tape pieces that hold the LED cables in place. Disconnect them if you want because you will need to take them out of the way to unscrew the next 3 bolts:
+
+* <img src="./Photos/Hacktoma/IMG_5755.JPG" height="285" align="center"> One between the red and green cables, and the iron core
+
+* <img src="./Photos/Hacktoma/IMG_5756.JPG" height="285" align="center"> Other between the iron core, and the front led
+
+* <img src="./Photos/Hacktoma/IMG_5757.JPG" height="285" align="center"> And the last one, between the side fan, and the foam barrier.
+
+These three bolts will take skill to remove, and to reinstall. For this kind of steps you will want to have a magnetized screwdriver.
+
+<img src="./Photos/Hacktoma/IMG_5761.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5762.JPG" height="285" align="center">
+
+Carefully pull from the electronics board, trying not to hold it from the optics, nor the fans. Be careful not to break the thermal film that sticks the processor to the lower case.
+
+<img src="./Photos/Hacktoma/IMG_5763.JPG" height="285" align="center">
+
+Now you have the electronics free to keep on with the disassembly.
+
+####Motherboard removal
+
+<img src="./Photos/Hacktoma/IMG_5768.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5769.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5770.JPG" height="285" align="center">
+
+To remove the motherboard from the projection unit, you need to unscrew three screws. The one in the first blurred photo is next to the 'U' shaped indentation on the top.
+
+<img src="./Photos/Hacktoma/IMG_5765.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5767.JPG" height="285" align="center">
+
+If you look behind the side fan, (which is stuck in place by some 2-face adhesive tape) you can see there is a connector. This connector is the reason we can't reach the optics' screws.
+
+<img src="./Photos/Hacktoma/IMG_5771.JPG" height="285" align="center">
+
+Gently pull from the electronics, making sure that the connector detaches normally. Disconnect the blue, red, and green LED cables if you haven't already.
+
+<img src="./Photos/Hacktoma/IMG_5772.JPG" height="285" align="center"><img src="./Photos/Hacktoma/IMG_5773.JPG" height="285" align="center">
+
+The motherboard can be put in a safe place, and we have the projection unit ready to make the modification.
+
